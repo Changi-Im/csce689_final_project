@@ -1,0 +1,5 @@
+loss,AdamW (Changi),SGDP,Lion,SGD (Changi),best
+isogclr_new,17.4,16.59,16.61,1.74,17.4
+cyclip,16.6,15.55,15.86,11.46,16.6
+sogclr,16.36,15.94,15.3,1.82,16.36
+clip,14.48,13.6,13.71,11.43,14.48
