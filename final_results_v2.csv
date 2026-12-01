@@ -1,0 +1,23 @@
+rank,source,loss,optimizer,lr,wd,TR@1,IR@1,ImageNet@1,Average,note
+1,Changi,isogclr_new,adamw,0.0002,0.02,14.94,10.68,26.58,17.4,
+2,Ravi,isogclr_new,lion,2e-05,0.2,13.7,10.51,25.63,16.61,
+3,Changi,cyclip,adamw,0.0002,0.02,13.72,10.36,25.73,16.6,
+4,Ravi,isogclr_new,sgdp,0.02,0.0001,15.56,9.68,24.54,16.59,
+5,Changi,sogclr,adamw,0.0002,0.02,13.5,10.4,25.19,16.36,
+6,Ravi,sogclr,sgdp,0.02,0.0001,14.74,9.48,23.61,15.94,
+7,Ravi,cyclip,lion,2e-05,0.2,13.52,9.77,24.3,15.86,
+8,Ravi,cyclip,sgdp,0.02,0.0001,14.26,10.34,22.06,15.55,
+9,Ravi,sogclr,lion,2e-05,0.2,12.0,9.7,24.21,15.3,
+10,Changi,clip,adamw,0.0002,0.02,12.22,9.26,21.96,14.48,
+11,Ravi,isogclr_new,lion,5e-05,0.2,11.68,8.37,22.22,14.09,first Lion setting; superseded by lr 2e-5 (better for every loss)
+12,Ravi,clip,lion,2e-05,0.2,11.36,8.84,20.92,13.71,
+13,Ravi,clip,sgdp,0.005,0.0001,13.18,9.35,18.28,13.6,rerun after lr 0.02 collapsed
+14,Ravi,cyclip,lion,5e-05,0.2,10.02,8.26,21.3,13.19,first Lion setting; superseded by lr 2e-5 (better for every loss)
+15,Ravi,clip,sgdp,0.001,0.0001,12.24,8.31,18.87,13.14,rerun after lr 0.02 collapsed
+16,Changi,cyclip,sgd,0.0002,0.02,10.26,7.31,16.8,11.46,
+17,Changi,clip,sgd,0.0002,0.02,10.4,7.01,16.87,11.43,
+18,Ravi,clip,lion,5e-05,0.2,8.26,7.1,17.99,11.11,first Lion setting; superseded by lr 2e-5 (better for every loss)
+19,Ravi,sogclr,lion,5e-05,0.2,8.02,5.33,18.45,10.6,first Lion setting; superseded by lr 2e-5 (better for every loss)
+20,Changi,sogclr,sgd,0.0002,0.02,1.58,1.0,2.9,1.82,barely learned (lr 2e-4 is very low for plain SGD)
+21,Changi,isogclr_new,sgd,0.0002,0.02,1.44,0.97,2.8,1.74,barely learned (lr 2e-4 is very low for plain SGD)
+22,Ravi,clip,sgdp,0.02,0.0001,0.04,0.02,0.09,0.05,collapsed (loss stuck at ln(128)); lower-lr reruns below
