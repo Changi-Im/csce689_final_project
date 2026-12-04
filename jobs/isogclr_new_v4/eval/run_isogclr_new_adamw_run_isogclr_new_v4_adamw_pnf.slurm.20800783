@@ -1,0 +1,160 @@
+Current directory: /scratch/user/chan.im/myFolder/03.MachineLearning/Final_project
+HUGGINGFACE_HUB_CACHE: ./checkpoints/huggingface
+Creating retrieval dataset
+len of train_dataset: 100000
+len of coco val: 5000
+Creating model
+Start training
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_1.pth
+Computing features for evaluation...
+/scratch/user/chan.im/myFolder/03.MachineLearning/Final_project/MLProject/lib/python3.11/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+Evaluation time 0:00:48
+coco val: {'txt_r1': 7.8, 'txt_r5': 21.74, 'txt_r10': 31.7, 'txt_r_mean': 20.41333333333333, 'img_r1': 3.906593626294534, 'img_r5': 13.303210844096125, 'img_r10': 21.004438402175218, 'img_r_mean': 12.738080957521959, 'r_mean': 16.575707145427643}
+zeroshot: {'zeroshot_top1': 14.73, 'zeroshot_top3': 26.726, 'zeroshot_top5': 32.996, 'zeroshot_top10': 42.234}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_2.pth
+Computing features for evaluation...
+Evaluation time 0:00:33
+coco val: {'txt_r1': 9.98, 'txt_r5': 26.2, 'txt_r10': 37.3, 'txt_r_mean': 24.49333333333333, 'img_r1': 6.461673797432924, 'img_r5': 19.113119277060257, 'img_r10': 28.95357671238354, 'img_r_mean': 18.17612326229224, 'r_mean': 21.334728297812784}
+zeroshot: {'zeroshot_top1': 16.728, 'zeroshot_top3': 30.122, 'zeroshot_top5': 36.59, 'zeroshot_top10': 45.652}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_3.pth
+Computing features for evaluation...
+Evaluation time 0:00:32
+coco val: {'txt_r1': 11.4, 'txt_r5': 27.82, 'txt_r10': 39.42, 'txt_r_mean': 26.213333333333335, 'img_r1': 6.849534167699628, 'img_r5': 20.58059098724459, 'img_r10': 30.545003798632493, 'img_r_mean': 19.32504298452557, 'r_mean': 22.769188158929452}
+zeroshot: {'zeroshot_top1': 18.432, 'zeroshot_top3': 32.044, 'zeroshot_top5': 38.652, 'zeroshot_top10': 47.892}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_4.pth
+Computing features for evaluation...
+Evaluation time 0:00:34
+coco val: {'txt_r1': 11.58, 'txt_r5': 27.86, 'txt_r10': 38.76, 'txt_r_mean': 26.066666666666663, 'img_r1': 7.109440601383502, 'img_r5': 21.38030309088728, 'img_r10': 31.340717341756967, 'img_r_mean': 19.943487011342583, 'r_mean': 23.005076839004623}
+zeroshot: {'zeroshot_top1': 19.968, 'zeroshot_top3': 33.436, 'zeroshot_top5': 39.99, 'zeroshot_top10': 48.486}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_5.pth
+Computing features for evaluation...
+Evaluation time 0:00:15
+coco val: {'txt_r1': 11.38, 'txt_r5': 28.4, 'txt_r10': 39.52, 'txt_r_mean': 26.433333333333337, 'img_r1': 7.749210284297653, 'img_r5': 21.816146187372546, 'img_r10': 31.720580590987243, 'img_r_mean': 20.42864568755248, 'r_mean': 23.430989510442906}
+zeroshot: {'zeroshot_top1': 20.414, 'zeroshot_top3': 32.942, 'zeroshot_top5': 39.13, 'zeroshot_top10': 47.53}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_6.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 11.98, 'txt_r5': 29.62, 'txt_r10': 40.64, 'txt_r_mean': 27.413333333333338, 'img_r1': 8.161062017673638, 'img_r5': 22.815786316925905, 'img_r10': 33.276020632572276, 'img_r_mean': 21.417622989057275, 'r_mean': 24.415478161195306}
+zeroshot: {'zeroshot_top1': 21.024, 'zeroshot_top3': 34.434, 'zeroshot_top5': 40.756, 'zeroshot_top10': 49.186}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_7.pth
+Computing features for evaluation...
+Evaluation time 0:00:15
+coco val: {'txt_r1': 11.64, 'txt_r5': 29.4, 'txt_r10': 41.1, 'txt_r_mean': 27.38, 'img_r1': 8.44096125394858, 'img_r5': 23.58350993642289, 'img_r10': 34.26766364108921, 'img_r_mean': 22.097378277153563, 'r_mean': 24.73868913857678}
+zeroshot: {'zeroshot_top1': 21.092, 'zeroshot_top3': 34.944, 'zeroshot_top5': 41.162, 'zeroshot_top10': 49.616}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_8.pth
+Computing features for evaluation...
+Evaluation time 0:00:15
+coco val: {'txt_r1': 12.18, 'txt_r5': 30.18, 'txt_r10': 42.14, 'txt_r_mean': 28.166666666666668, 'img_r1': 8.59290655364069, 'img_r5': 23.919389019952817, 'img_r10': 34.051741373105685, 'img_r_mean': 22.188012315566397, 'r_mean': 25.177339491116534}
+zeroshot: {'zeroshot_top1': 21.412, 'zeroshot_top3': 35.112, 'zeroshot_top5': 41.366, 'zeroshot_top10': 49.68}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_9.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 13.06, 'txt_r5': 30.36, 'txt_r10': 41.74, 'txt_r_mean': 28.386666666666667, 'img_r1': 9.024751089607742, 'img_r5': 23.91139189891639, 'img_r10': 34.25966652005278, 'img_r_mean': 22.39860316952564, 'r_mean': 25.392634918096153}
+zeroshot: {'zeroshot_top1': 22.602, 'zeroshot_top3': 35.808, 'zeroshot_top5': 41.942, 'zeroshot_top10': 49.696}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_10.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 13.26, 'txt_r5': 31.32, 'txt_r10': 42.58, 'txt_r_mean': 29.05333333333333, 'img_r1': 9.212683433963774, 'img_r5': 24.95901475468831, 'img_r10': 35.375264904634335, 'img_r_mean': 23.182321031095473, 'r_mean': 26.117827182214402}
+zeroshot: {'zeroshot_top1': 22.096, 'zeroshot_top3': 35.422, 'zeroshot_top5': 41.564, 'zeroshot_top10': 49.664}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_11.pth
+Computing features for evaluation...
+Evaluation time 0:00:15
+coco val: {'txt_r1': 13.14, 'txt_r5': 31.36, 'txt_r10': 43.44, 'txt_r_mean': 29.313333333333333, 'img_r1': 9.284657523291616, 'img_r5': 24.615138550121955, 'img_r10': 35.45923467551681, 'img_r_mean': 23.119676916310127, 'r_mean': 26.21650512482173}
+zeroshot: {'zeroshot_top1': 22.72, 'zeroshot_top3': 35.814, 'zeroshot_top5': 41.762, 'zeroshot_top10': 49.676}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_12.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 12.52, 'txt_r5': 30.86, 'txt_r10': 41.78, 'txt_r_mean': 28.386666666666667, 'img_r1': 9.81246751169579, 'img_r5': 25.706745571594226, 'img_r10': 36.04702307169419, 'img_r_mean': 23.855412051661403, 'r_mean': 26.121039359164037}
+zeroshot: {'zeroshot_top1': 23.026, 'zeroshot_top3': 36.214, 'zeroshot_top5': 42.646, 'zeroshot_top10': 50.242}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_13.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 13.54, 'txt_r5': 32.94, 'txt_r10': 44.8, 'txt_r_mean': 30.426666666666666, 'img_r1': 9.796473269622936, 'img_r5': 25.650765724339237, 'img_r10': 36.326922307969134, 'img_r_mean': 23.924720433977104, 'r_mean': 27.175693550321885}
+zeroshot: {'zeroshot_top1': 23.536, 'zeroshot_top3': 36.542, 'zeroshot_top5': 42.512, 'zeroshot_top10': 49.918}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_14.pth
+Computing features for evaluation...
+Evaluation time 0:00:14
+coco val: {'txt_r1': 13.92, 'txt_r5': 33.12, 'txt_r10': 44.48, 'txt_r_mean': 30.506666666666664, 'img_r1': 9.920428645687553, 'img_r5': 26.138590107561278, 'img_r10': 36.73077692030869, 'img_r_mean': 24.263265224519174, 'r_mean': 27.384965945592917}
+zeroshot: {'zeroshot_top1': 24.1, 'zeroshot_top3': 37.334, 'zeroshot_top5': 43.142, 'zeroshot_top10': 50.928}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_15.pth
+Computing features for evaluation...
+Evaluation time 0:00:14
+coco val: {'txt_r1': 13.04, 'txt_r5': 31.8, 'txt_r10': 43.58, 'txt_r_mean': 29.473333333333333, 'img_r1': 9.58055100163941, 'img_r5': 25.72673837418529, 'img_r10': 36.250949658123076, 'img_r_mean': 23.852746344649262, 'r_mean': 26.663039838991295}
+zeroshot: {'zeroshot_top1': 24.648, 'zeroshot_top3': 37.718, 'zeroshot_top5': 43.488, 'zeroshot_top10': 50.958}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_16.pth
+Computing features for evaluation...
+Evaluation time 0:00:14
+coco val: {'txt_r1': 13.42, 'txt_r5': 32.58, 'txt_r10': 43.56, 'txt_r_mean': 29.853333333333335, 'img_r1': 10.26430485025391, 'img_r5': 26.57843176456476, 'img_r10': 36.982686232956134, 'img_r_mean': 24.6084742825916, 'r_mean': 27.23090380796247}
+zeroshot: {'zeroshot_top1': 24.51, 'zeroshot_top3': 37.27, 'zeroshot_top5': 43.064, 'zeroshot_top10': 50.636}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_17.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 13.52, 'txt_r5': 33.96, 'txt_r10': 45.78, 'txt_r_mean': 31.08666666666667, 'img_r1': 10.116358111080011, 'img_r5': 26.566436083010117, 'img_r10': 37.19061137990324, 'img_r_mean': 24.624468524664454, 'r_mean': 27.855567595665562}
+zeroshot: {'zeroshot_top1': 25.048, 'zeroshot_top3': 38.336, 'zeroshot_top5': 44.172, 'zeroshot_top10': 51.324}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_18.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 14.06, 'txt_r5': 33.18, 'txt_r10': 45.16, 'txt_r_mean': 30.8, 'img_r1': 10.124355232116438, 'img_r5': 26.9183094086129, 'img_r10': 37.47450917669639, 'img_r_mean': 24.839057939141906, 'r_mean': 27.819528969570953}
+zeroshot: {'zeroshot_top1': 24.982, 'zeroshot_top3': 38.238, 'zeroshot_top5': 43.858, 'zeroshot_top10': 51.136}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_19.pth
+Computing features for evaluation...
+Evaluation time 0:00:14
+coco val: {'txt_r1': 13.24, 'txt_r5': 32.92, 'txt_r10': 44.48, 'txt_r_mean': 30.213333333333335, 'img_r1': 10.116358111080011, 'img_r5': 26.574433204046542, 'img_r10': 37.15462433523931, 'img_r_mean': 24.615138550121955, 'r_mean': 27.414235941727647}
+zeroshot: {'zeroshot_top1': 25.128, 'zeroshot_top3': 38.34, 'zeroshot_top5': 43.976, 'zeroshot_top10': 51.282}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_20.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 13.84, 'txt_r5': 32.6, 'txt_r10': 44.8, 'txt_r_mean': 30.41333333333333, 'img_r1': 10.228317805589988, 'img_r5': 26.458474949018353, 'img_r10': 37.238594106121795, 'img_r_mean': 24.641795620243375, 'r_mean': 27.527564476788353}
+zeroshot: {'zeroshot_top1': 25.702, 'zeroshot_top3': 38.908, 'zeroshot_top5': 44.632, 'zeroshot_top10': 52.078}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_21.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 14.74, 'txt_r5': 35.32, 'txt_r10': 46.92, 'txt_r_mean': 32.32666666666667, 'img_r1': 10.796113399176297, 'img_r5': 27.21020432644248, 'img_r10': 37.842376744372025, 'img_r_mean': 25.282898156663602, 'r_mean': 28.804782411665137}
+zeroshot: {'zeroshot_top1': 25.712, 'zeroshot_top3': 38.756, 'zeroshot_top5': 44.46, 'zeroshot_top10': 51.918}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_22.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 14.6, 'txt_r5': 33.44, 'txt_r10': 45.3, 'txt_r_mean': 31.113333333333333, 'img_r1': 10.744132112439521, 'img_r5': 27.342156823543526, 'img_r10': 38.12627454116518, 'img_r_mean': 25.404187825716075, 'r_mean': 28.258760579524704}
+zeroshot: {'zeroshot_top1': 25.724, 'zeroshot_top3': 39.03, 'zeroshot_top5': 44.58, 'zeroshot_top10': 51.798}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_23.pth
+Computing features for evaluation...
+Evaluation time 0:00:14
+coco val: {'txt_r1': 14.7, 'txt_r5': 33.98, 'txt_r10': 46.62, 'txt_r_mean': 31.766666666666662, 'img_r1': 10.924067335759126, 'img_r5': 28.025910672158023, 'img_r10': 38.49014354832261, 'img_r_mean': 25.81337385207992, 'r_mean': 28.790020259373293}
+zeroshot: {'zeroshot_top1': 25.984, 'zeroshot_top3': 39.266, 'zeroshot_top5': 44.754, 'zeroshot_top10': 51.912}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_24.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 14.44, 'txt_r5': 34.6, 'txt_r10': 46.7, 'txt_r_mean': 31.913333333333338, 'img_r1': 11.167979527370147, 'img_r5': 28.093886200967653, 'img_r10': 38.989963613099285, 'img_r_mean': 26.083943113812364, 'r_mean': 28.99863822357285}
+zeroshot: {'zeroshot_top1': 26.264, 'zeroshot_top3': 39.478, 'zeroshot_top5': 44.992, 'zeroshot_top10': 52.058}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_25.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 14.48, 'txt_r5': 34.68, 'txt_r10': 46.24, 'txt_r_mean': 31.8, 'img_r1': 10.95205725938662, 'img_r5': 27.889959614538768, 'img_r10': 38.79803270822504, 'img_r_mean': 25.880016527383475, 'r_mean': 28.840008263691736}
+zeroshot: {'zeroshot_top1': 26.362, 'zeroshot_top3': 39.638, 'zeroshot_top5': 45.06, 'zeroshot_top10': 52.126}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_26.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 14.66, 'txt_r5': 34.52, 'txt_r10': 46.28, 'txt_r_mean': 31.820000000000004, 'img_r1': 11.255947858770842, 'img_r5': 27.973929385421247, 'img_r10': 39.049942020872486, 'img_r_mean': 26.09327308835486, 'r_mean': 28.95663654417743}
+zeroshot: {'zeroshot_top1': 26.474, 'zeroshot_top3': 39.564, 'zeroshot_top5': 45.098, 'zeroshot_top10': 52.12}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_27.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 14.6, 'txt_r5': 34.38, 'txt_r10': 46.76, 'txt_r_mean': 31.913333333333338, 'img_r1': 10.908073093686273, 'img_r5': 27.94194090127554, 'img_r10': 38.87000679755288, 'img_r_mean': 25.906673597504902, 'r_mean': 28.91000346541912}
+zeroshot: {'zeroshot_top1': 26.656, 'zeroshot_top3': 39.756, 'zeroshot_top5': 45.3, 'zeroshot_top10': 52.266}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_28.pth
+Computing features for evaluation...
+Evaluation time 0:00:13
+coco val: {'txt_r1': 14.62, 'txt_r5': 34.48, 'txt_r10': 46.0, 'txt_r_mean': 31.7, 'img_r1': 10.920068775240914, 'img_r5': 27.857971130393057, 'img_r10': 38.854012555480026, 'img_r_mean': 25.877350820371333, 'r_mean': 28.788675410185668}
+zeroshot: {'zeroshot_top1': 26.598, 'zeroshot_top3': 39.73, 'zeroshot_top5': 45.198, 'zeroshot_top10': 52.316}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_29.pth
+Computing features for evaluation...
+Evaluation time 0:00:14
+coco val: {'txt_r1': 15.08, 'txt_r5': 34.52, 'txt_r10': 46.78, 'txt_r_mean': 32.126666666666665, 'img_r1': 11.115998240633372, 'img_r5': 28.17385741133192, 'img_r10': 39.03794633931785, 'img_r_mean': 26.109267330427713, 'r_mean': 29.11796699854719}
+zeroshot: {'zeroshot_top1': 26.688, 'zeroshot_top3': 39.808, 'zeroshot_top5': 45.33, 'zeroshot_top10': 52.3}
+load checkpoint from ./output/adamW/isogclr_new_v4_cc3m_g0.8_e30_pnf/checkpoint_30.pth
+Computing features for evaluation...
+Evaluation time 0:00:14
+coco val: {'txt_r1': 14.64, 'txt_r5': 34.52, 'txt_r10': 46.34, 'txt_r_mean': 31.833333333333332, 'img_r1': 11.036027030269103, 'img_r5': 28.06989483785837, 'img_r10': 38.94198088688072, 'img_r_mean': 26.01596758500273, 'r_mean': 28.92465045916803}
+zeroshot: {'zeroshot_top1': 26.662, 'zeroshot_top3': 39.852, 'zeroshot_top5': 45.242, 'zeroshot_top10': 52.338}
+Training time 2:14:09

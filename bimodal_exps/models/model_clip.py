@@ -4,7 +4,7 @@ import timm
 from transformers import AutoModel, RobertaModel
 
 from models.losses import CLIP_Loss, CyCLIP_Loss, SogCLR_Loss, VICReg_Loss
-from models.losses import iSogCLR_New_v2_Loss, iSogCLR_New_v1_Loss, onlineCLR_Loss, iSogCLR_New_Loss
+from models.losses import iSogCLR_New_v2_Loss, iSogCLR_New_v1_Loss, iSogCLR_New_v3_Loss, onlineCLR_Loss, iSogCLR_New_Loss, iSogCLR_New_v4_Loss
 
 import torch
 from torch import nn
@@ -36,6 +36,13 @@ class CLIP(nn.Module):
                  use_temp_net = True,
                  alpha = 1.0,
                  distributed=True,
+                 use_sfns=False,
+                 lambda_sfns=0.4,
+                 use_pcr=False,
+                 pcr_kappa=0.05,
+                 pcr_min=0.5,
+                 pcr_max=1.5,
+                 use_pnf=False
                  ):
         super().__init__()
 
@@ -100,6 +107,13 @@ class CLIP(nn.Module):
         elif self.ita_type == 'isogclr_new':
             self.criterion = iSogCLR_New_Loss(world_size=world_size, gamma=sogclr_gamma, rho_I=rho_I, rho_T=rho_T, tau_init=tau_init, bsz=bsz,
                                               use_temp_net=use_temp_net, feature_dim=embed_dim)
+        elif self.ita_type == 'isogclr_new_v4':
+            self.criterion = iSogCLR_New_v4_Loss(world_size=world_size, gamma=sogclr_gamma, rho_I=rho_I, rho_T=rho_T, tau_init=tau_init, bsz=bsz,
+                                              use_temp_net=use_temp_net, feature_dim=embed_dim, use_pnf=use_pnf)
+        elif self.ita_type == 'isogclr_new_v3':
+            self.criterion = iSogCLR_New_v3_Loss(world_size=world_size, gamma=sogclr_gamma, rho_I=rho_I, rho_T=rho_T, tau_init=tau_init, bsz=bsz,
+                                              use_temp_net=use_temp_net, feature_dim=embed_dim, use_sfns=use_sfns, lambda_sfns=lambda_sfns, 
+                                              use_pcr=use_pcr, pcr_kappa=pcr_kappa, pcr_min=pcr_min, pcr_max=pcr_max)
         else:
             raise NotImplementedError
 
@@ -171,7 +185,7 @@ class CLIP(nn.Module):
             info_dict['avg_image_tau'] = avg_image_tau
             info_dict['lamda'] = 0.0
 
-        elif self.ita_type in ['sogclr_dro', 'isogclr_new']:
+        elif self.ita_type in ['sogclr_dro', 'isogclr_new', 'isogclr_new_v3', 'isogclr_new_v4']:
             if self.distributed:
                 image_ids = concat_all_gather(idx)
                 text_ids = concat_all_gather(text_idx)

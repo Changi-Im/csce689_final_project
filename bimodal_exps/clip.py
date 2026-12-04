@@ -436,7 +436,14 @@ def main(args):
                   world_size=args.world_size, ita_type=args.ita_type, sogclr_gamma=args.sogclr_gamma, rho_I=args.rho_I, rho_T=args.rho_T, tau_init=args.tau_init,
                   eta_init=args.eta_init, beta_u=args.beta_u, temp=args.temp, learnable_temp=args.learnable_temp,
                   vicreg_sim_coeff=args.vicreg_sim_coeff, vicreg_std_coeff=args.vicreg_std_coeff, personalized_tau=args.personalized_tau, 
-                  use_temp_net=args.isogclr_temp_net, alpha=args.alpha, distributed=args.distributed)
+                  use_temp_net=args.isogclr_temp_net, alpha=args.alpha, distributed=args.distributed,
+                  use_sfns=args.use_sfns,
+                  lambda_sfns=args.lambda_sfns,
+                  use_pcr=args.use_pcr,
+                  pcr_kappa=args.pcr_kappa,
+                  pcr_min=args.pcr_min,
+                  pcr_max=args.pcr_max,
+                  use_pnf=args.use_pnf)
     model = model.to(device)
 
     if (args.evaluate or args.ita_type == 'isogclr_denoise') and not args.evaluate_all:
@@ -445,6 +452,15 @@ def main(args):
         state_dict = checkpoint['model']             
         model.load_state_dict(state_dict, strict=False)  
         print('load checkpoint from %s' % args.checkpoint)
+
+    s_epoch = 0
+    if args.retrain:
+        assert len(args.checkpoint) > 0
+        checkpoint = torch.load(args.checkpoint, map_location='cpu') 
+        state_dict = checkpoint['model']             
+        model.load_state_dict(state_dict, strict=False)  
+        print('load checkpoint from %s' % args.checkpoint)
+        s_epoch = int(args.checkpoint.split('_')[-1].replace('.pth', ''))
 
     if args.check_samples_tau:
         image_tau_array = []
@@ -495,7 +511,7 @@ def main(args):
 
     print("Start training")
     start_time = time.time()    
-    for epoch in range(0, max_epoch):    
+    for epoch in range(s_epoch, max_epoch):    
         if args.evaluate and args.evaluate_all:
             checkpoint_path = args.checkpoint.replace('checkpoint_30.pth', f'checkpoint_{epoch+1}.pth')
             checkpoint = torch.load(checkpoint_path, map_location='cpu') 
@@ -650,6 +666,7 @@ if __name__ == '__main__':
     parser.add_argument('--batch_size_test', default=128, type=int)
     parser.add_argument('--k_test', default=256, type=int)
     parser.add_argument('--evaluate', action='store_true')
+    parser.add_argument('--retrain', action='store_true')
     parser.add_argument('--checkpoint', default='', type=str)
     parser.add_argument('--device', default='cuda')
     parser.add_argument('--seed', default=42, type=int)
@@ -664,7 +681,7 @@ if __name__ == '__main__':
 
     # loss config
     parser.add_argument('--ita_type', required=True, choices=['clip', 'cyclip', 'vicreg', 'sogclr', 'sogclr_dro', 
-                        'isogclr_new_v2', 'isogclr_new_v1', 'isogclr_new', 'onlineclr'])
+                        'isogclr_new_v4', 'isogclr_new_v3', 'isogclr_new_v2', 'isogclr_new_v1', 'isogclr_new', 'onlineclr'])
     parser.add_argument('--vicreg_sim_coeff', default=25.0, type=float)
     parser.add_argument('--vicreg_std_coeff', default=25.0, type=float)
     parser.add_argument('--sogclr_gamma', default=0.8, type=float)
@@ -680,6 +697,13 @@ if __name__ == '__main__':
     parser.add_argument('--store_tau', action='store_true')
     parser.add_argument('--isogclr_temp_net', action='store_true')
     parser.add_argument('--alpha', default=1.0, type=float, help='for isogclr_denoise')
+    parser.add_argument('--use_sfns', action='store_true', help='Enable Semantic False-Negative Suppression (SFNS)')
+    parser.add_argument('--lambda_sfns', default=0.4, type=float, help='Weight for semantic false-negative suppression')
+    parser.add_argument('--use_pcr', action='store_true', help='Enable Positive Pair Confidence Reweighting (PCR)')
+    parser.add_argument('--pcr_kappa', default=0.05, type=float, help='Temperature parameter for PCR confidence calculation')
+    parser.add_argument('--pcr_min', default=0.5, type=float, help='Minimum normalized PCR confidence weight')
+    parser.add_argument('--pcr_max', default=1.5, type=float, help='Maximum normalized PCR confidence weight')
+    parser.add_argument('--use_pnf',  action='store_true')
 
     # set the fraction of data used for training
     parser.add_argument('--train_frac', default=1.0, type=float)
